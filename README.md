@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="profile/rumomo-header.svg" alt="Rumomo — Ruymán Mora | Desarrollo de software, videojuegos e infraestructura | 42" width="100%"/>
+<a href="https://ruymanmora.es/"><img src="profile/rumomo-header.svg" alt="Rumomo 42 · Press Start — portfolio de Ruymán Mora" width="100%"/></a>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-31D6C5?style=for-the-badge&logo=firefoxbrowser&logoColor=08111F)](https://ruymanmora.es/)
+[![Portfolio](https://img.shields.io/badge/START-FFE17C?style=for-the-badge&logo=firefoxbrowser&logoColor=211840)](https://ruymanmora.es/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruyman-mora/)
-[![Contacto](https://img.shields.io/badge/CONTACTO-A78BFA?style=for-the-badge&logo=gmail&logoColor=08111F)](mailto:ruymanmora@gmail.com)
+[![Contacto](https://img.shields.io/badge/CONTACTO-F3A5E5?style=for-the-badge&logo=gmail&logoColor=211840)](mailto:ruymanmora@gmail.com)
 
 </div>
 
-## `> whoami`
+## 🕹️ Player 01 · Sobre mí
 
 Soy **Ruymán Mora**, aunque seguramente me encuentres como **Rumomo** o **Momo**.  
 Desde Tenerife, desarrollo aplicaciones, aprendo sobre IA y trabajo en mi propio videojuego.
@@ -18,7 +18,7 @@ Desde Tenerife, desarrollo aplicaciones, aprendo sobre IA y trabajo en mi propio
 - 🎮 Actualmente: Saratrescu, mi proyecto de terror psicológico en Unity.
 - 🔬 Me interesa entender por qué fallan las cosas y cómo podemos hacerlo mejor.
 
-## `> ./proyectos --destacados`
+## 🗺️ Quest log · Mis proyectos
 
 <div align="center">
 
@@ -34,7 +34,7 @@ Desde Tenerife, desarrollo aplicaciones, aprendo sobre IA y trabajo en mi propio
 
 Algunos proyectos son privados o de uso interno. En mi portfolio explico mi aportación y qué partes he desarrollado con ayuda de IA.
 
-## `> stack --explorar`
+## 🎒 Inventario · Tecnologías
 
 <div align="center">
 
@@ -61,7 +61,7 @@ Algunos proyectos son privados o de uso interno. En mi portfolio explico mi apor
 
 </details>
 
-## `> git log --graph`
+## 👾 Game history · Contribuciones
 
 <div align="center">
 
@@ -74,7 +74,7 @@ Algunos proyectos son privados o de uso interno. En mi portfolio explico mi apor
 <div align="center">
 
 **Mejor cuatro ojos que dos.**  
-*Siempre hay algo nuevo que aprender.*
+*La aventura continúa. Siempre hay algo nuevo que aprender.*
 
 `42`
 
